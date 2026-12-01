@@ -1,7 +1,7 @@
 {
   "dataset_rows": {
-    "draws": 407325,
-    "prizes": 49495
+    "draws": 407366,
+    "prizes": 49502
   },
   "date_range": {
     "first": "2016-07-20",
@@ -129,9 +129,9 @@
       "sha256": "d4a7a11f57f3b4c5937b457abcee12c9dd0dcd54c2acf02ddac7599af73c521b"
     },
     "draws/bingo18/2026-12.csv": {
-      "bytes": 25985,
-      "data_rows": 65,
-      "sha256": "0863c1aaeb42f973d30b1265895e478410a6069e93fb3966acad5a0aef85ffc9"
+      "bytes": 34722,
+      "data_rows": 87,
+      "sha256": "e0e10c7b77e221424489d11632ecdbed97b71b918053bd35b858fe7d02295954"
     },
     "draws/keno/2019-08.csv": {
       "bytes": 359449,
@@ -574,14 +574,14 @@
       "sha256": "6ce3bd92213ada94fa2786cf62c1d29e80c46e6c8fab3f3047df74d8e73746ba"
     },
     "draws/keno/2026-12.csv": {
-      "bytes": 23723,
-      "data_rows": 47,
-      "sha256": "6830c685f61681a7f751332653d6054dfe296bed1c29dfcfbd2d9732c4b83884"
+      "bytes": 32736,
+      "data_rows": 65,
+      "sha256": "7d03179b5e4e75c4f465f55f9f2ede1c4287a9eea63db334b7d58c33a3c9d211"
     },
     "draws/lotto535/all.csv": {
-      "bytes": 443356,
-      "data_rows": 1039,
-      "sha256": "c5e9ac728997c47f2db76544f0930b2cf19cfafba7ec8e11f3020525cfa2de04"
+      "bytes": 443774,
+      "data_rows": 1040,
+      "sha256": "0f381f581e3f93ea7e325dc742caf5cd0d75302c8f0f1e2feb6599a6255145f8"
     },
     "draws/max3d/all.csv": {
       "bytes": 969358,
@@ -615,11 +615,11 @@
     },
     "metadata/dataset-summary.json": {
       "bytes": 2149,
-      "sha256": "cd5a5e0e4958a830883dc2fc36365cfa7f91895662cf1c5576fbc2d981b1a2eb"
+      "sha256": "821b7ded38fc2104573946f8af9ea5fadf86b0686cc5b3d616af361143ce3982"
     },
     "metadata/quality-report.json": {
       "bytes": 187760,
-      "sha256": "b13945eaf6c08adde54d123d538270759bfd712d6b58fd58b6ae8f5a09adfa43"
+      "sha256": "e1c3389e6788092bf0bb5836237eacb9b4f35e01054924fa6893684ab42e7cde"
     },
     "prize_rules.csv": {
       "bytes": 89189,
@@ -637,9 +637,9 @@
       "sha256": "6a18db614246e3d8e35c699a74273221f4a23163ee53657f0dab138c33bfd5b6"
     },
     "prizes/lotto535/all.csv": {
-      "bytes": 2559152,
-      "data_rows": 7993,
-      "sha256": "6de9224d041c8c20673145a800e69b13fbf8f3c423aec0901bd4910bbdfcea63"
+      "bytes": 2560908,
+      "data_rows": 8000,
+      "sha256": "fd90473cdcd8ee204ef01cdb27edd57c47f0446d4cc22a2f60a67bed6d14dc12"
     },
     "prizes/max3d/all.csv": {
       "bytes": 6083679,
@@ -659,12 +659,12 @@
     "prizes/mega645/all.csv": {
       "bytes": 2325996,
       "data_rows": 6376,
-      "sha256": "59444a433967f63c5c9d7bafc9f3a0fde55274bcdbec3effa76b0c53249ed7fb"
+      "sha256": "530709cf2dfe4cb01f042e745ea34203af60c40ca54d6304cbe7d46c8d88fef5"
     },
     "prizes/power655/all.csv": {
       "bytes": 2642831,
       "data_rows": 7145,
-      "sha256": "007b465122e0e9c016fccd5ae3cc1e435087c8248ed94583c6872face43d050e"
+      "sha256": "54aff0f0723023bd6f54599581b791b4cd1041ff117815aeaeecd389ec144d98"
     }
   },
   "methodology_versions": {
@@ -675,5 +675,5 @@
   "parser_version": "0.2.0",
   "repository_commit": "d9f0740b8a518623a1ce118edd70bdbd72286fb2",
   "schema_version": 1,
-  "snapshot_at": "2026-12-01T05:38:24+00:00"
+  "snapshot_at": "2026-12-01T07:53:49+00:00"
 }
