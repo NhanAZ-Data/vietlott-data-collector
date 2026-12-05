@@ -1,11 +1,11 @@
 {
   "dataset_rows": {
-    "draws": 408133,
+    "draws": 408145,
     "prizes": 49569
   },
   "date_range": {
     "first": "2016-07-20",
-    "last": "2026-12-04"
+    "last": "2026-12-05"
   },
   "files": {
     "draws/bingo18/2024-12.csv": {
@@ -574,9 +574,9 @@
       "sha256": "6ce3bd92213ada94fa2786cf62c1d29e80c46e6c8fab3f3047df74d8e73746ba"
     },
     "draws/keno/2026-12.csv": {
-      "bytes": 200650,
-      "data_rows": 400,
-      "sha256": "18679c4b3884f13622ae0321bd1559d9e64a23fa3d917a73513c3d330fae24e7"
+      "bytes": 206658,
+      "data_rows": 412,
+      "sha256": "5b7cdaf4520bd5b4e865a298edb4c50e8c81fb683f73878a68b02082508a9197"
     },
     "draws/lotto535/all.csv": {
       "bytes": 447324,
@@ -615,11 +615,11 @@
     },
     "metadata/dataset-summary.json": {
       "bytes": 2149,
-      "sha256": "d6850b3b8b9cbd40cd453c6e632689c0ae72c020b71977f8ecea7b7d84cf2d1c"
+      "sha256": "2b820e29dff7a5a31b649a70a53454220e9e408ead7950a99c5f6efa1aae9bfb"
     },
     "metadata/quality-report.json": {
-      "bytes": 189213,
-      "sha256": "5bf926715e228d7fc8f8dc3645fc9635cd62ef14fb7f0520e1e7196dcd14f533"
+      "bytes": 189374,
+      "sha256": "3d918a4bb9b9a53ea6fe15babe792cb4881ca257f4721f4f1a12f8dd50b2f46a"
     },
     "prize_rules.csv": {
       "bytes": 89189,
@@ -639,7 +639,7 @@
     "prizes/lotto535/all.csv": {
       "bytes": 2573202,
       "data_rows": 8049,
-      "sha256": "7737ba58bc6cda15080c42f17bab2ed3677f9642f6e4d7190db2ec1bfe510e1b"
+      "sha256": "623ce387d1a2ff57e9f92d443c2ce4db856cf0dec6fbb01535f7d152fd5165cc"
     },
     "prizes/max3d/all.csv": {
       "bytes": 6083679,
@@ -659,12 +659,12 @@
     "prizes/mega645/all.csv": {
       "bytes": 2327934,
       "data_rows": 6384,
-      "sha256": "4ba01272689fbee980e3aead3679741ced65b81a9737c374abb9420ccad686e7"
+      "sha256": "1cce03101064046d2bd5ef1c5e33f191110c5295d76f644b4649267de2743bac"
     },
     "prizes/power655/all.csv": {
       "bytes": 2645291,
       "data_rows": 7155,
-      "sha256": "72197d14be548b81749fe5b1f3bb62b12cf93cdb3ea44d380f156303ef565ff7"
+      "sha256": "9af18bc0788a4a3731cc195a4a5e7dc98695041d040827de450054227bd4f167"
     }
   },
   "methodology_versions": {
@@ -675,5 +675,5 @@
   "parser_version": "0.2.0",
   "repository_commit": "d9f0740b8a518623a1ce118edd70bdbd72286fb2",
   "schema_version": 1,
-  "snapshot_at": "2026-12-04T19:42:54+00:00"
+  "snapshot_at": "2026-12-05T00:02:15+00:00"
 }
