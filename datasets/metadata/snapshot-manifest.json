@@ -1,11 +1,11 @@
 {
   "dataset_rows": {
-    "draws": 409708,
+    "draws": 409790,
     "prizes": 49694
   },
   "date_range": {
     "first": "2016-07-20",
-    "last": "2026-12-11"
+    "last": "2026-12-12"
   },
   "files": {
     "draws/bingo18/2024-12.csv": {
@@ -129,9 +129,9 @@
       "sha256": "d4a7a11f57f3b4c5937b457abcee12c9dd0dcd54c2acf02ddac7599af73c521b"
     },
     "draws/bingo18/2026-12.csv": {
-      "bytes": 536746,
-      "data_rows": 1351,
-      "sha256": "ae8744be3927921ff865d9e7ffa16bbb362f49beed0c65882fb010b574653183"
+      "bytes": 569311,
+      "data_rows": 1433,
+      "sha256": "782a6bad72d31de0623d29f9c316f8d3b3e03052b5000f890f2d53318bcc5127"
     },
     "draws/keno/2019-08.csv": {
       "bytes": 359449,
@@ -615,11 +615,11 @@
     },
     "metadata/dataset-summary.json": {
       "bytes": 2149,
-      "sha256": "c0f6a60177ac73534803e24f83babbb409375fefe8945051dc2bd4b44ee598e0"
+      "sha256": "50a3d697a185dfd15aa8ba65bb305f79f1ebc433da610984ea6723c516cc93f4"
     },
     "metadata/quality-report.json": {
-      "bytes": 191473,
-      "sha256": "c275fb4206cfd6b88dc6bd524aef0cf25aecacc077d253e63b8044935aac8b60"
+      "bytes": 191634,
+      "sha256": "07d8cd23971e4d73796fe5d52c650478d373fe8a5ec0d7f289f78c02114059ac"
     },
     "prize_rules.csv": {
       "bytes": 89189,
@@ -675,5 +675,5 @@
   "parser_version": "0.2.0",
   "repository_commit": "d9f0740b8a518623a1ce118edd70bdbd72286fb2",
   "schema_version": 1,
-  "snapshot_at": "2026-12-11T23:18:36+00:00"
+  "snapshot_at": "2026-12-12T07:29:54+00:00"
 }

@@ -7,7 +7,7 @@
     "structural_validity": "Deterministic validation of identifier width, result shape, number range and uniqueness rules."
   },
   "duplicate_draw_examples": [],
-  "generated_from_dataset_at": "2026-12-11T23:18:36+00:00",
+  "generated_from_dataset_at": "2026-12-12T07:29:54+00:00",
   "grain": "one canonical row per (product, draw_id)",
   "limitations": [
     "Legacy canonical rows do not always retain every raw source observation. Conflict counts are therefore reported as unavailable rather than zero.",
@@ -17,9 +17,9 @@
     "bingo18": {
       "candidate_gaps": {
         "classification_counts": {
-          "unresolved": 13317
+          "unresolved": 13319
         },
-        "count": 13317,
+        "count": 13319,
         "interpretation": "An absent numeric ID is a candidate gap only. It is not classified as a missing draw without source evidence.",
         "ranges": [
           {
@@ -3693,6 +3693,12 @@
             "count": 2,
             "first_id": "0200372",
             "last_id": "0200373"
+          },
+          {
+            "classification": "unresolved",
+            "count": 2,
+            "first_id": "0200550",
+            "last_id": "0200551"
           }
         ]
       },
@@ -3703,54 +3709,54 @@
         "validation_mismatches": 0
       },
       "draw_confirmation": {
-        "confirmed": 104039,
+        "confirmed": 104121,
         "not_confirmed": 30
       },
       "first_date": "2024-12-03",
-      "last_date": "2026-12-11",
-      "max_id": "0200508",
+      "last_date": "2026-12-12",
+      "max_id": "0200592",
       "min_id": "0083123",
       "prize_coverage": {
         "draws_with_prize_rows": 30,
         "prize_rows": 3000,
-        "rate": 0.00028827
+        "rate": 0.00028804
       },
       "prize_status": {
         "complete": 30,
         "not_applicable": 30,
-        "rules_available": 104009
+        "rules_available": 104091
       },
       "result_coverage": {
         "rate": 1.0,
-        "rows_with_result": 104069
+        "rows_with_result": 104151
       },
-      "rows": 104069,
+      "rows": 104151,
       "source_agreement": {
         "conflict_count_reason": "Raw source observations were not retained consistently in legacy rows.",
         "conflicts": null,
         "multi_source_consensus": 0,
         "official_direct": 956,
         "official_verified_match": 384,
-        "pending_official": 15113,
+        "pending_official": 15195,
         "single_secondary_source": 75730,
         "unknown": 11886
       },
       "source_origin": {
         "community": 75730,
         "official": 1340,
-        "secondary": 15113,
+        "secondary": 15195,
         "unknown": 11886
       },
       "source_verification": {
         "official_direct": 956,
         "official_verified_match": 384,
-        "pending_official": 15113,
+        "pending_official": 15195,
         "single_secondary_source": 75730,
         "unknown": 11886
       },
       "structural_validity": {
         "unchecked": 397,
-        "valid": 103672
+        "valid": 103754
       }
     },
     "keno": {
@@ -7046,12 +7052,12 @@
   "schema_version": 1,
   "totals": {
     "cross_checked_rows": 6901,
-    "draw_rows": 409708,
+    "draw_rows": 409790,
     "draws_with_prizes": 6823,
     "duplicate_draw_keys": 0,
     "official_source_rows": 7861,
     "prize_rows": 49694,
-    "result_rows": 409708,
-    "structurally_valid_rows": 408923
+    "result_rows": 409790,
+    "structurally_valid_rows": 409005
   }
 }
