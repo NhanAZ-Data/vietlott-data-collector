@@ -1,11 +1,11 @@
 {
   "dataset_rows": {
-    "draws": 409981,
+    "draws": 410057,
     "prizes": 49731
   },
   "date_range": {
     "first": "2016-07-20",
-    "last": "2026-12-13"
+    "last": "2026-12-14"
   },
   "files": {
     "draws/bingo18/2024-12.csv": {
@@ -129,9 +129,9 @@
       "sha256": "d4a7a11f57f3b4c5937b457abcee12c9dd0dcd54c2acf02ddac7599af73c521b"
     },
     "draws/bingo18/2026-12.csv": {
-      "bytes": 642389,
-      "data_rows": 1617,
-      "sha256": "9108e06d70a46d48f4cb8459bb27570d3feb0981222498d48a5407f911174426"
+      "bytes": 667802,
+      "data_rows": 1681,
+      "sha256": "6f52e3bfa45115d48f547ffa3780e37190f0b9104d20084ebacd0c764baf9565"
     },
     "draws/keno/2019-08.csv": {
       "bytes": 359449,
@@ -574,9 +574,9 @@
       "sha256": "6ce3bd92213ada94fa2786cf62c1d29e80c46e6c8fab3f3047df74d8e73746ba"
     },
     "draws/keno/2026-12.csv": {
-      "bytes": 552490,
-      "data_rows": 1102,
-      "sha256": "953b9d77fea9921776b5f89bd8628e00980cb7facd37b6cd3ac9970c3b917b31"
+      "bytes": 558505,
+      "data_rows": 1114,
+      "sha256": "4e9b17093883be104964ecafa36abc9d1877b1e17f0000e3fe72a780250ae2a5"
     },
     "draws/lotto535/all.csv": {
       "bytes": 456179,
@@ -615,11 +615,11 @@
     },
     "metadata/dataset-summary.json": {
       "bytes": 2149,
-      "sha256": "adebcb7e005d712a7aa175721311d1b572cb8d310a2c0bcfd84c6150c94a645c"
+      "sha256": "77299e0833e8c377fb485668911060bf3da2e5a6547d2f86254d5fb4db7ebfea"
     },
     "metadata/quality-report.json": {
-      "bytes": 191957,
-      "sha256": "af1de3b9ba2c4abc9994634985411c37b53ba60de93bed0e39de23849a2b44af"
+      "bytes": 192120,
+      "sha256": "2751cbc658c3f37fc087b8a359cc995b3dc7d5146e521238958c3676b379dc8f"
     },
     "prize_rules.csv": {
       "bytes": 89189,
@@ -675,5 +675,5 @@
   "parser_version": "0.2.0",
   "repository_commit": "d9f0740b8a518623a1ce118edd70bdbd72286fb2",
   "schema_version": 1,
-  "snapshot_at": "2026-12-13T21:22:15+00:00"
+  "snapshot_at": "2026-12-14T05:31:32+00:00"
 }
