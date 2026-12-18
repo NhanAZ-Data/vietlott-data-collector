@@ -7,7 +7,7 @@
     "structural_validity": "Deterministic validation of identifier width, result shape, number range and uniqueness rules."
   },
   "duplicate_draw_examples": [],
-  "generated_from_dataset_at": "2026-12-18T15:00:13+00:00",
+  "generated_from_dataset_at": "2026-12-18T18:49:38+00:00",
   "grain": "one canonical row per (product, draw_id)",
   "limitations": [
     "Legacy canonical rows do not always retain every raw source observation. Conflict counts are therefore reported as unavailable rather than zero.",
@@ -6793,47 +6793,47 @@
         "validation_mismatches": 0
       },
       "draw_confirmation": {
-        "confirmed": 1074
+        "confirmed": 1075
       },
       "first_date": "2025-06-29",
-      "last_date": "2026-12-17",
-      "max_id": "01074",
+      "last_date": "2026-12-18",
+      "max_id": "01075",
       "min_id": "00001",
       "prize_coverage": {
-        "draws_with_prize_rows": 1074,
-        "prize_rows": 8238,
+        "draws_with_prize_rows": 1075,
+        "prize_rows": 8245,
         "rate": 1.0
       },
       "prize_status": {
         "complete": 720,
-        "secondary_complete": 354
+        "secondary_complete": 355
       },
       "result_coverage": {
         "rate": 1.0,
-        "rows_with_result": 1074
+        "rows_with_result": 1075
       },
-      "rows": 1074,
+      "rows": 1075,
       "source_agreement": {
         "conflict_count_reason": "Raw source observations were not retained consistently in legacy rows.",
         "conflicts": null,
         "multi_source_consensus": 0,
         "official_direct": 0,
         "official_verified_match": 721,
-        "pending_official": 353,
+        "pending_official": 354,
         "single_secondary_source": 0,
         "unknown": 0
       },
       "source_origin": {
         "official": 721,
-        "secondary": 353
+        "secondary": 354
       },
       "source_verification": {
         "official_verified_match": 721,
-        "pending_official": 353
+        "pending_official": 354
       },
       "structural_validity": {
         "unchecked": 21,
-        "valid": 1053
+        "valid": 1054
       }
     },
     "max3d": {
@@ -7124,12 +7124,12 @@
   "schema_version": 1,
   "totals": {
     "cross_checked_rows": 6901,
-    "draw_rows": 411331,
-    "draws_with_prizes": 6842,
+    "draw_rows": 411332,
+    "draws_with_prizes": 6843,
     "duplicate_draw_keys": 0,
     "official_source_rows": 7861,
-    "prize_rows": 49812,
-    "result_rows": 411331,
-    "structurally_valid_rows": 410546
+    "prize_rows": 49819,
+    "result_rows": 411332,
+    "structurally_valid_rows": 410547
   }
 }
